@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: scc-human-resource-attendance
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/session
+    envVars:
+      - key: HR_BOOTSTRAP_KEY
+        sync: false
+      - key: HR_HOST
+        value: 0.0.0.0
+      - key: HR_DATA_FILE
+        value: /var/data/attendance.properties
+      - key: HR_COOKIE_SECURE
+        value: "true"
+      - key: HR_REQUIRE_BOOTSTRAP_KEY
+        value: "true"
+    disk:
+      name: attendance-data
+      mountPath: /var/data
+      sizeGB: 1
