@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "SCC HUMAN RESOURCE",
+  "short_name": "SCC HUMAN RESOURCE",
+  "description": "Private HR event attendance and employee check-in.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f7f3",
+  "theme_color": "#142d2a",
+  "icons": [
+    {
+      "src": "/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- SCC HUMAN RESOURCE install icon using the app's institute colors. -->
+  <rect width="512" height="512" rx="112" fill="#193b33"/>
+  <rect x="76" y="76" width="360" height="360" rx="82" fill="#d7ed8a"/>
+  <path d="M183 360V152h91c58 0 91 29 91 78 0 51-34 81-93 81h-43v49h-46Zm46-91h43c30 0 46-13 46-38 0-23-16-35-45-35h-44v73Z" fill="#193b33"/>
+  <circle cx="360" cy="360" r="36" fill="#80a85c"/>
+</svg>
